@@ -1,5 +1,5 @@
 # Dil's Runtipi AppStore
-Add this appstore by copying https://github.com/dilroopg/DilsRuntipiStore/ into your runtipi repo settings.
+Add this appstore by copying https://github.com/hardlysleeping/DilsRuntipiStore/ into your runtipi repo settings.
 
 ## Repository Structure
 
